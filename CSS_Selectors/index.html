@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS Selectors</title>
+        <link rel="stylesheet" href="styles.css">
+             <!--why does everything have to be named index? i dont like it-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+            <!--sets the width of the page to the width of the window-->
+    </head>
+    <header>
+        <div>
+            <H1 class="position_2">CSS Selectors</H1>
+            <a class="position_3" id="login" href="https://myaccount.google.com" target="_blank">Login</a>
+            <!--ive disabled the inline suggestions, why am i still getting them!!
+            it keeps screwing up the opening and closing brackets-->
+        </div>
+    </header>
+
+    <body>
+            <!--style just here to act as a reference for how to do inline style-->
+        <h2>Welcome to My Web Page</h2>
+        <p>idk i need some more content</p>
+        <div style ="display: grid; grid-template-columns: auto auto auto; align-items: center;">
+            <!--<caption class="position_1"for="park">Src: https://picjumbo.com/</caption>-->
+            <img  class = "park1" id="park1" src="/CSS_Selectors/autumn-park-path-with-colorful-fallen-leaves-picjumbo-com.jpeg" alt="An autumn park path with colorful fallen leaves" width = 80%/>
+            <img class="park2" id="park2" src="/CSS_Selectors/autumn-park-path-with-colorful-fallen-leaves-picjumbo-com.jpeg" alt="An autumn park path with colorful fallen leaves" width = 80%/>
+            <img class="park3" id="park3" src="/CSS_Selectors/autumn-park-path-with-colorful-fallen-leaves-picjumbo-com.jpeg" alt="An autumn park path with colorful fallen leaves" width = 80%/>
+            <figcaption class = "park1" style="grid-column: 1;">Src: https://picjumbo.com/</figcaption>
+            <figcaption class="park2" class = "position_2">Src: https://picjumbo.com/</figcaption>
+            <figcaption class = "park3">Src: https://picjumbo.com/</figcaption>
+        </div>
+
+        <footer>&copy; Copyright Kopka, Joseph</footer>
+            <!--i tried like 6 different utf codes before i found one that worked :)-->
+    </body>
+</html>
