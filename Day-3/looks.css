@@ -30,8 +30,8 @@ Header section styling:
 - Content centered horizontally
 */
 header {
-background-color: #5eccb4dc;
-color: rgb(17, 241, 9);
+background-color: #0000008a;
+color: rgb(255, 0, 0);
 padding: 30px;
 text-align: center;
 position: relative;
@@ -61,10 +61,10 @@ Main content container:
 main {
 max-width: 800px;
 margin: 40px auto;
-background: rgba(158, 149, 149, 0.767);
+background: rgba(0, 0, 0, 0.75);
 padding: 50px 50px;
 border-radius: 100px;
-box-shadow: 10px 20px 1px rgba(30, 185, 126, 0.5);
+box-shadow: 10px 20px 1px rgba(95, 132, 86, 0.644);
 position: relative;
 z-index: 1;
 }
@@ -110,7 +110,7 @@ margin-right: auto;
 border: 3px solid #faf8f8;
 border-radius: 8px;
 font-size: 16px;
-background-color: #bbbce9cc;
+background-color: #ffffffdb;
 }
 
 /* 
@@ -121,6 +121,10 @@ Submit button styling:
 - Bold text for emphasis
 - transition property enables smooth hover animation
 */
+.input_label {
+    color: white;
+}
+
 button {
 display: block;
 box-sizing: border-box;
@@ -129,7 +133,7 @@ margin-left: auto;
 margin-right: auto;
 width: 50%;
 padding: 14px;
-background: linear-gradient(to right, #e0f805, #f50404, #0cf504);
+background: linear-gradient(to right, green, black, green);
 color: white;
 border: none;
 border-radius: 20px;
@@ -162,7 +166,7 @@ Back link styling:
 display: block;
 margin-top: 30px;
 text-align: center;
-color: #000000;
+color: #ffffff;
 font-weight: bold;
 text-decoration: none;
 }
@@ -174,8 +178,8 @@ Footer styling:
 - Smaller font size for secondary information
 */
 footer {
-background-color: #5eccb4;
-color: rgba(7, 160, 33, 0.603);
+background-color: #000000;
+color: rgb(255, 255, 255);
 text-align: center;
 padding: 15px;
 margin-top: 40px;
